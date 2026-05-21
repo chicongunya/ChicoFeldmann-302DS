@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chico Currículos
 
-## Getting Started
+Aplicação de gestão e cadastro de currículos desenvolvida com Next.js App Router, Tailwind CSS e React Hook Form.
 
-First, run the development server:
+## Funcionalidades implementadas
+
+- Landing page com apresentação do produto.
+- Lista de currículos com filtro em tempo real por nome ou cargo.
+- Detalhes do currículo em rota dinâmica.
+- Formulário de cadastro completo com validação por Yup.
+- Campos dinâmicos para experiências profissionais e formações acadêmicas.
+- Persistência mockada em `localStorage`.
+- Upload falso de imagem usando preview local.
+- Feedback visual com toasts Sonner.
+
+## Tecnologias
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- React Hook Form
+- Yup
+- react-input-mask-next
+- Sonner
+- lucide-react
+
+## Como rodar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura principal
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `app/page.tsx`: landing page.
+- `app/sistema/paginas/curriculos/page.tsx`: lista de currículos.
+- `app/sistema/paginas/curriculos/[id]/page.tsx`: detalhes do candidato.
+- `app/sistema/paginas/curriculos/novo/page.tsx`: formulário de cadastro.
+- `lib/curriculos.ts`: dados mockados e persistência local.
